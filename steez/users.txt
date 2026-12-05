@@ -1,0 +1,6 @@
+# Steez Client - felhasználók listája (soronként egy Minecraft-név).
+# Aki itt szerepel, annál a Steez logó megjelenik a nevénél (tab lista + nametag)
+# minden más Steez klienst használó játékosnál.
+# Te magad mindig látod a saját logódat, ide akkor kell beírni a neved, hogy MÁSOK is lássák.
+# Példa:
+# smitexyz
